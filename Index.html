@@ -1,1 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Function to sum all arguments passed to it
+function sum(...args) {
+    return args.reduce((total, num) => total + num, 0);
+}
 
+// Helper function to convert degrees to radians (since Math functions use radians)
+function degreesToRadians(degrees) {
+    return degrees * (Math.PI / 180);
+}
+
+// Function to calculate sine of an angle in degrees
+function sinDegrees(degrees) {
+    return Math.sin(degreesToRadians(degrees));
+}
+
+// Function to calculate cosine of an angle in degrees
+function cosDegrees(degrees) {
+    return Math.cos(degreesToRadians(degrees));
+}
+
+// Function to calculate tangent of an angle in degrees
+function tanDegrees(degrees) {
+    return Math.tan(degreesToRadians(degrees));
+}
+
+// Example usage: Sum of arguments
+console.log("Sum of 1, 2, 3, 4:", sum(1, 2, 3, 4)); // Output: 10
+console.log("Sum of 5, 10, 15:", sum(5, 10, 15)); // Output: 30
+
+// Example usage: Trigonometric values in degrees
+console.log("Sin(30 degrees):", sinDegrees(30)); // Output: 0.5
+console.log("Cos(45 degrees):", cosDegrees(45)); // Output: 0.7071067811865476
+console.log("Tan(60 degrees):", tanDegrees(60)); // Output: 1.7320508075688767
+
+// Additional examples for common angles
+const angles = [0, 30, 45, 60, 90];
+angles.forEach(angle => {
+    console.log(`Angle: ${angle}° - Sin: ${sinDegrees(angle).toFixed(4)}, Cos: ${cosDegrees(angle).toFixed(4)}, Tan: ${tanDegrees(angle).toFixed(4)}`);
+});
+
+    </script>
+</body>
+</html>
