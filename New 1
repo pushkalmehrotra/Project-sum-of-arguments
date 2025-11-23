@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First JavaScript</title>
+</head>
+<body>
+    <h1>Hi! I am learning JavaScript</h1>
+    <p>I made a page to add numbers and do random stuff.</p>
+    
+    <div id="output"></div>
+    
+    <script>
+        // Add numbers
+        function sum(a, b) {
+            return a + b;
+        }
+
+        // Random numbers
+        let rand1 = Math.random();
+        let rand2 = Math.random();
+        let randSum = rand1 + rand2;
+
+        // Put on page
+        let output = document.getElementById("output");
+        output.innerHTML = "Sum of 1 and 2: " + sum(1, 2) + "<br>";
+        output.innerHTML += "Sum of 3 and 4: " + sum(3, 4) + "<br>";
+        output.innerHTML += "Random 1: " + rand1 + "<br>";
+        output.innerHTML += "Random 2: " + rand2 + "<br>";
+        output.innerHTML += "Sum of randoms: " + randSum + "<br>";
+    </script>
+    
+    <p>That's all for now.</p>
+</body>
+</html>
